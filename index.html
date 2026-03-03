@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Montagem Perfeita | Escolha + Monte Seu PC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg { background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/1920/1080') center/cover; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+
+  <!-- NAV -->
+  <nav class="bg-black border-b border-zinc-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-emerald-400">Montagem Perfeita</h1>
+      <div class="space-x-8 text-sm">
+        <a href="#escolher" class="hover:text-emerald-400 transition">Escolher Peças</a>
+        <a href="#montar" class="hover:text-emerald-400 transition">Como Montar</a>
+        <a href="#dicas" class="hover:text-emerald-400 transition">Dicas Extras</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg h-screen flex items-center">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="text-6xl font-bold mb-4">Monte o PC dos seus sonhos</h2>
+      <p class="text-xl mb-8">Guia completo: escolha as peças certas + passo a passo pra montar sem erro</p>
+      <a href="#escolher" class="bg-emerald-500 hover:bg-emerald-600 px-10 py-4 rounded-full text-lg font-semibold transition inline-block">
+        Começar agora 🔥
+      </a>
+    </div>
+  </section>
+
+  <!-- ESCOLHER PEÇAS -->
+  <section id="escolher" class="py-20 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">1. Como Escolher as Peças</h2>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- CPU -->
+        <div class="bg-zinc-800 p-8 rounded-2xl border border-zinc-700 hover:border-emerald-500 transition">
+          <i class="fa-solid fa-microchip text-4xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Processador (CPU)</h3>
+          <p class="text-zinc-400">Gamer: Ryzen 5 7600 / i5-14600K ou superior.<br>Trabalho: Ryzen 7 ou i7.<br>Dica: Veja o socket da placa-mãe antes!</p>
+        </div>
+
+        <!-- GPU -->
+        <div class="bg-zinc-800 p-8 rounded-2xl border border-zinc-700 hover:border-emerald-500 transition">
+          <i class="fa-solid fa-gamepad text-4xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Placa de Vídeo (GPU)</h3>
+          <p class="text-zinc-400">1080p: RTX 4060 / RX 7600<br>1440p: RTX 4070 Ti / RX 7800 XT<br>4K: RTX 4080 ou superior</p>
+        </div>
+
+        <!-- RAM -->
+        <div class="bg-zinc-800 p-8 rounded-2xl border border-zinc-700 hover:border-emerald-500 transition">
+          <i class="fa-solid fa-memory text-4xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Memória RAM</h3>
+          <p class="text-zinc-400">Mínimo 32GB (2x16GB) DDR5 6000MHz CL30.<br>RGB se você for foda.</p>
+        </div>
+
+        <!-- Armazenamento -->
+        <div class="bg-zinc-800 p-8 rounded-2xl border border-zinc-700 hover:border-emerald-500 transition">
+          <i class="fa-solid fa-hard-drive text-4xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Armazenamento</h3>
+          <p class="text-zinc-400">1TB NVMe Gen4 (Samsung 990 Pro, WD SN850X etc)<br>+ HDD 4TB se quiser guardar muita coisa</p>
+        </div>
+
+        <!-- Fonte -->
+        <div class="bg-zinc-800 p-8 rounded-2xl border border-zinc-700 hover:border-emerald-500 transition">
+          <i class="fa-solid fa-plug text-4xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Fonte de Alimentação</h3>
+          <p class="text-zinc-400">80+ Gold ou Platinum, 750W+ (depende da GPU).<br>Modular = menos bagunça</p>
+        </div>
+
+        <!-- Gabinete -->
+        <div class="bg-zinc-800 p-8 rounded-2xl border border-zinc-700 hover:border-emerald-500 transition">
+          <i class="fa-solid fa-computer text-4xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Gabinete</h3>
+          <p class="text-zinc-400">Bom fluxo de ar (Mesh), suporte 360mm AIO na frente.<br>Exemplos: Lian Li Lancool 216, Corsair 4000D</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12 text-zinc-400">
+        <p>Quer ajuda com orçamento específico? Manda seu valor e uso que eu te monto a lista perfeita 🔥</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO MONTAR -->
+  <section id="montar" class="py-20">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">2. Como Montar Passo a Passo</h2>
+      
+      <div class="space-y-12">
+        <div class="flex gap-8">
+          <div class="w-12 h-12 bg-emerald-500 text-black rounded-full flex items-center justify-center font-bold flex-shrink-0">1</div>
+          <div>
+            <h3 class="text-2xl font-semibold">Prepare o ambiente</h3>
+            <p class="text-zinc-400">Mesa limpa, pulseira antiestática ou toque no metal do gabinete toda hora. Nada de tapete.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-8">
+          <div class="w-12 h-12 bg-emerald-500 text-black rounded-full flex items-center justify-center font-bold flex-shrink-0">2</div>
+          <div>
+            <h3 class="text-2xl font-semibold">Instale CPU + Cooler na placa-mãe</h3>
+            <p class="text-zinc-400">Alinhar o triângulo, pressione até encaixar, aplique pasta térmica (método do grão de arroz).</p>
+          </div>
+        </div>
+
+        <div class="flex gap-8">
+          <div class="w-12 h-12 bg-emerald-500 text-black rounded-full flex items-center justify-center font-bold flex-shrink-0">3</div>
+          <div>
+            <h3 class="text-2xl font-semibold">RAM, SSD e WiFi</h3>
+            <p class="text-zinc-400">RAM nos slots A2 e B2, SSD no slot principal M.2.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-8">
+          <div class="w-12 h-12 bg-emerald-500 text-black rounded-full flex items-center justify-center font-bold flex-shrink-0">4</div>
+          <div>
+            <h3 class="text-2xl font-semibold">Coloque a placa-mãe no gabinete</h3>
+            <p class="text-zinc-400">Parafusos standoffs, I/O shield primeiro.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-8">
+          <div class="w-12 h-12 bg-emerald-500 text-black rounded-full flex items-center justify-center font-bold flex-shrink-0">5</div>
+          <div>
+            <h3 class="text-2xl font-semibold">Fonte, cabos e GPU</h3>
+            <p class="text-zinc-400">Conecte tudo (24-pin, 8-pin CPU, PCIe), instale GPU por último.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-8">
+          <div class="w-12 h-12 bg-emerald-500 text-black rounded-full flex items-center justify-center font-bold flex-shrink-0">6</div>
+          <div>
+            <h3 class="text-2xl font-semibold">Ligue e teste!</h3>
+            <p class="text-zinc-400">Primeiro boot fora do gabinete (paperclip test na fonte). Depois tudo dentro.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DICAS -->
+  <section id="dicas" class="py-20 bg-zinc-900">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-10">Dicas de Ouro</h2>
+      <ul class="text-left max-w-md mx-auto space-y-4 text-lg">
+        <li class="flex items-start gap-3"><span class="text-emerald-400">✅</span> Sempre atualize BIOS antes de instalar CPU nova</li>
+        <li class="flex items-start gap-3"><span class="text-emerald-400">✅</span> Gerencie os cabos (cable management = vida mais fácil)</li>
+        <li class="flex items-start gap-3"><span class="text-emerald-400">✅</span> Teste com MemTest86 e FurMark antes de jogar</li>
+        <li class="flex items-start gap-3"><span class="text-emerald-400">✅</span> Compre na Kabum, Pichau ou Terabyte (melhor suporte BR)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black py-12 text-center text-zinc-500">
+    <p>Feito com tesão por Grok pra você, Pedroz 🔥</p>
+    <p class="mt-2">Quer versão com formulário de orçamento ou fotos reais? Só pedir que eu mando atualizado.</p>
+  </footer>
+
+</body>
+</html>
